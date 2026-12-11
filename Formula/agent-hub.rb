@@ -1,8 +1,8 @@
 class AgentHub < Formula
   desc "Menu bar hub for the AI agents on your Mac: sessions, quota, plugins"
   homepage "https://github.com/KenseiTheOne/agent-hub"
-  url "https://github.com/KenseiTheOne/agent-hub/archive/refs/tags/v0.1.17.tar.gz"
-  sha256 "b241e1940f99a9e999fb6a3875417d8a809f3fa4e41f01f48a418d4a2fd15f46"
+  url "https://github.com/KenseiTheOne/agent-hub/archive/refs/tags/v0.1.18.tar.gz"
+  sha256 "4e9a76dc673faeb4c80c4e12d858409d8151bb4d7cedcc339bb7b82692b7214e"
   license "MIT"
   head "https://github.com/KenseiTheOne/agent-hub.git", branch: "main"
 
